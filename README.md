@@ -20,6 +20,8 @@ Every project has its own README next to the notebook with the data, the steps a
 The Titanic project also has a small Streamlit app ([`Projects/app.py`](Projects/app.py)) that
 loads the saved model (`Projects/titanic_model.pkl`) and scores a passenger from form inputs.
 
+**Live demo:** https://titanic-survival-app-d0i1.onrender.com - the Streamlit app is deployed on Render, so the first load may take up to a minute.
+
 ## Practice notebooks
 
 | Notebook | Covers |
